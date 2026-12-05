@@ -1,0 +1,14 @@
+# backups and snapshots produced by the repair / guard scripts
+amfix-backup-*/
+sideloadly-snapshots/
+*.bak
+*.reg
+
+# trace / log output
+*.etl
+*.csv
+*.txt
+!LICENSE.txt
+
+# local scratch
+scratch/
